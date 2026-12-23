@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Taimoor Khan 👋
 
-<!--
-**taimijadoon27/taimijadoon27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Product Designer | UI/UX Designer | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a creative and technology-driven professional interested in building meaningful digital products through thoughtful design and development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming ideas into intuitive user experiences, solving problems, and continuously learning new technologies.
+
+### 🚀 About Me
+
+- 🎨 Focused on UI/UX and Product Design
+- 💻 Learning and developing my skills in Python and Java
+- 📱 Interested in web applications and digital products
+- 🧩 Passionate about user-centered design and problem-solving
+- 🌍 Based in Vilnius, Lithuania
+
+### 🛠️ Skills & Tools
+
+**Design**
+- Figma
+- UI/UX Design
+- Wireframing & Prototyping
+- User Flows
+- Responsive Design
+
+**Development**
+- Python
+- Java
+- HTML & CSS
+- Git & GitHub
+
+**Other Tools**
+- Microsoft Office
+- Notion
+
+### 📂 Featured Projects
+
+Projects and case studies coming soon.
+
+### 🎓 Education & Certifications
+
+- Professional Bachelor's in Computing and Informatics
+- Google UX Design Professional Certificate
+- Internet of Things coursework
+
+### 🤝 Connect With Me
+
+- LinkedIn: [Taimoor Khan](https://www.linkedin.com/in/taimoor-khan-72406a240/)
+- Behance: [My Design Portfolio](https://www.behance.net/taimoorkhan28)
+
+---
+
+⭐ Thanks for visiting my profile! I'm always interested in learning, collaborating, and building meaningful digital experiences.
