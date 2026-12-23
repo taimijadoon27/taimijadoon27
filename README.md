@@ -1,3 +1,4 @@
+![Taimoor Khan Portfolio Banner](Design,%20Develop,%20Innovate%20in%20Vilnius.png)
 # Hi, I'm Taimoor Khan 👋
 
 ### Product Designer | UI/UX Designer | Aspiring Software Developer
